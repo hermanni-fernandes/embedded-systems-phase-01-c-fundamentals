@@ -1,6 +1,7 @@
 
 # Compiled executables
 main
+exercise
 *.exe
 *.out
 *.elf

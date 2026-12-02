@@ -40,7 +40,7 @@ microcontrollers, and industrial applications.
 | Lesson | Topic | Status |
 |---|---|---|
 | 01 | C Program Structure | Completed |
-| 02 | Variables and Data Types | Planned |
+| 02 | Variables and Data Types | Completed |
 | 03 | Constants and Operators | Planned |
 | 04 | Input and Output | Planned |
 | 05 | Conditional Statements | Planned |
