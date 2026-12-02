@@ -1,0 +1,65 @@
+
+# Compiled executables
+main
+*.exe
+*.out
+*.elf
+*.bin
+*.hex
+
+# Object files
+*.o
+*.obj
+
+# Libraries
+*.a
+*.so
+*.so.*
+*.dll
+*.dylib
+*.lib
+
+# Debug and profiling files
+*.dSYM/
+*.su
+*.map
+*.gcno
+*.gcda
+*.gcov
+core
+core.*
+
+# Build directories
+build/
+bin/
+obj/
+out/
+cmake-build-*/
+
+# CMake generated files
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+CTestTestfile.cmake
+compile_commands.json
+
+# VS Code local settings
+.vscode/
+.history/
+
+# Temporary files
+*.tmp
+*.log
+*.swp
+*.swo
+*~
+
+# Operating system files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
